@@ -41,7 +41,7 @@
 ## 🖼️ نمایی از محیط برنامه
 
 <div align="center">
-  <img src="assets/screenshot.png" alt="محیط برنامه جیم شو | Phantom Student" width="90%" />
+  <img src="assets/screenshot.jpeg" alt="محیط برنامه جیم شو | Phantom Student" width="90%" />
 </div>
 
 ---
